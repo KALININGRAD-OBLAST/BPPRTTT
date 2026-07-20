@@ -10,4 +10,5 @@
 <a href="https://fluffle.cc/archive-of-our-own">fluffle.cc</a>　　<a href="https://zombielovejuice.atabook.org/">新Book</a>　　<a href="https://pronouns.cc/@ARC">Prns.cc</a>　　<a href="https://r7.whiteboardfox.com/gallery/@ROSS0CADERE">Gallery</a>
 </p>
 <p align="right"> <a href="https://postimg.cc/gallery/ydgV46D"><sub>stupid stl-mugshot soundalikes</sub></a><br>
-<sub>credits to dean 4 helping me make these yo</sub>
+<sub>credits to dean 4 helping me make these yo</sub><br>
+<p align="right"> <a href="https://fluffle.cc/myexplanation"> <sub>EXPLANATION</sub></a></p>
